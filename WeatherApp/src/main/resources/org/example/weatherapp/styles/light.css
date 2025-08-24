@@ -1,0 +1,56 @@
+/* light.css */
+
+/* Overall background and text colors */
+.root {
+    -fx-base: #FFFFFF;
+    -fx-background: #f9f9f9;
+    -fx-text-fill: #333;
+}
+
+/* Header Style */
+.top {
+    -fx-background-color: #2196F3;
+    -fx-padding: 10px;
+}
+
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #333;
+}
+
+/* General VBox styles */
+.vbox {
+    -fx-spacing: 20px;
+    -fx-alignment: top-center;
+    -fx-padding: 20px;
+}
+
+/* Weather Info Section */
+.vbox > Label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #333;
+    -fx-padding: 10px;
+}
+
+/* Button styling */
+.button {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+/* TextField styling */
+.text-field {
+    -fx-font-size: 14px;
+    -fx-padding: 5px;
+    -fx-border-color: #ccc;
+    -fx-background-color: #fff;
+}
+
+/* Weather Icon styling */
+.image-view {
+    -fx-padding: 10px;
+}

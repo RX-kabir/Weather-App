@@ -1,0 +1,183 @@
+/* ===== DARK THEME ===== */
+.root {
+    -fx-background-color: linear-gradient(to bottom, #1a1a2e, #16213e);
+}
+
+/* Main containers */
+.main-container {
+    -fx-background-color: linear-gradient(to bottom, #1a1a2e, #16213e);
+}
+
+.header-container {
+    -fx-background-color: #0f3460;
+    -fx-padding: 15px;
+}
+
+.content-container {
+    -fx-padding: 20px;
+    -fx-background-color: rgba(45, 45, 45, 0.9);
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 10, 0, 0, 0);
+}
+
+/* Text styles */
+.header-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-fill: #ffffff;
+    -fx-effect: dropshadow(three-pass-box, #0D47A1, 3, 0, 0, 0);
+}
+
+.temp-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.condition-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #ffffff;
+}
+
+.feels-like-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #aaaaaa;
+}
+
+.card-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-fill: #ffffff;
+}
+
+.card-content {
+    -fx-font-size: 14px;
+    -fx-text-fill: #ffffff;
+}
+
+.section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-fill: #ffffff;
+}
+
+/* Input fields */
+.search-field {
+    -fx-background-radius: 20;
+    -fx-padding: 8px 15px;
+    -fx-font-size: 14px;
+    -fx-background-color: #2d2d3d;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #aaaaaa;
+    -fx-pref-width: 300px;
+}
+
+.search-field:focused {
+    -fx-border-color: #4fc3f7;
+    -fx-border-width: 2;
+    -fx-border-radius: 20;
+}
+
+/* Buttons */
+.search-button, .theme-toggle-button {
+    -fx-background-radius: 20;
+    -fx-background-color: #4fc3f7;
+    -fx-text-fill: #000000;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 15px;
+    -fx-cursor: hand;
+}
+
+.search-button:hover, .theme-toggle-button:hover {
+    -fx-background-color: #29b6f6;
+}
+
+/* Cards */
+.weather-card, .info-card, .forecast-container, .history-container {
+    -fx-padding: 15px;
+    -fx-background-color: #2d2d3d;
+    -fx-background-radius: 10;
+    -fx-border-color: #393939;
+    -fx-border-radius: 10;
+}
+
+.info-grid {
+    -fx-hgap: 15;
+    -fx-vgap: 15;
+}
+
+/* Scroll panes */
+.main-scrollpane, .history-scrollpane {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.main-scrollpane .viewport, .history-scrollpane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Forecast and history items */
+.forecast-items .hbox, .history-items .hbox {
+    -fx-padding: 10px;
+    -fx-background-color: #3d3d4d;
+    -fx-background-radius: 8;
+    -fx-border-color: #4d4d5d;
+    -fx-border-radius: 8;
+}
+
+.forecast-items .text, .history-items .text {
+    -fx-fill: #ffffff;
+}
+
+/* Weather icon effects */
+.image-view {
+    -fx-effect: dropshadow(three-pass-box, rgba(79, 195, 247, 0.3), 5, 0, 0, 0);
+}
+
+/* ===== LIGHT THEME (Default) ===== */
+.root:light {
+    -fx-background-color: linear-gradient(to bottom, #2196F3, #64B5F6);
+}
+
+.header-container:light {
+    -fx-background-color: #1976D2;
+}
+
+.content-container:light {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+}
+
+.header-title:light {
+    -fx-fill: #ffffff;
+}
+
+.temp-label:light, .condition-label:light, .card-title:light, .card-content:light, .section-title:light {
+    -fx-text-fill: #000000;
+    -fx-fill: #000000;
+}
+
+.feels-like-label:light {
+    -fx-text-fill: #616161;
+}
+
+.search-field:light {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+    -fx-prompt-text-fill: #616161;
+}
+
+.search-button:light, .theme-toggle-button:light {
+    -fx-background-color: #0D47A1;
+    -fx-text-fill: white;
+}
+
+.weather-card:light, .info-card:light, .forecast-container:light, .history-container:light {
+    -fx-background-color: #E3F2FD;
+    -fx-border-color: transparent;
+}
+
+.forecast-items:light .hbox, .history-items:light .hbox {
+    -fx-background-color: white;
+    -fx-border-color: #2196F3;
+}
